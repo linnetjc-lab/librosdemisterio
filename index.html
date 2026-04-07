@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Libros de fantasía y misterio: Autores Independientes</title>
+<meta name="description" content="Explora las mejores novelas de misterio y libros de fantasía de autores independientes. Historias envolventes, thrillers y mundos mágicos en Luna Negra.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--negro: #050505;
+--rojo-sangre: #8b0000;
+--rojo-brillante: #ff3333;
+--azul-noche: #000b1a;
+--gradiente: linear-gradient(135deg, #8b0000 0%, #000b1a 100%);
+--texto: #f4f4f4;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+background-color: var(--negro);
+color: var(--texto);
+font-family: 'Raleway', sans-serif;
+line-height: 1.6;
+}
+h1, h2, h3 { font-family: 'Cinzel', serif; text-align: center; letter-spacing: 1px; }
+
+/* --- HEADER & LOGO SVG --- */
+header {
+padding: 15px 5%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: rgba(0,0,0,0.95);
+border-bottom: 1px solid #222;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: white; }
+.moon-svg { width: 45px; height: 45px; filter: drop-shadow(0 0 5px var(--rojo-sangre)); }
+
+nav a { color: #ccc; text-decoration: none; margin-left: 20px; font-weight: 600; font-size: 0.85rem; transition: 0.3s; }
+nav a:hover { color: var(--rojo-brillante); }
+
+/* --- HERO --- */
+.hero {
+height: 70vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background: radial-gradient(circle, #1a0808 0%, var(--negro) 80%);
+text-align: center;
+padding: 20px;
+}
+.hero h1 { font-size: 3.5rem; margin-bottom: 20px; background: linear-gradient(to bottom, #fff, #8b0000); -webkit-background-clip: text; -webkit-fill-color: transparent; color: white; }
+.hero p { max-width: 650px; font-size: 1.1rem; color: #bbb; margin-bottom: 30px; }
+
+/* --- SECCIÓN LIBRERÍA (Centrada e Inmersiva) --- */
+.libreria { padding: 80px 10%; }
+.grid-libros {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 50px;
+margin-top: 50px;
+justify-items: center;
+}
+.libro-card {
+background: #0d0d0d;
+border: 1px solid #1a1a1a;
+padding: 20px;
+text-align: center;
+transition: transform 0.4s ease, border-color 0.4s ease;
+max-width: 350px;
+}
+.libro-card:hover {
+transform: translateY(-15px);
+border-color: var(--rojo-sangre);
+box-shadow: 0 10px 30px rgba(139, 0, 0, 0.3);
+}
+.libro-card img {
+width: 100%;
+height: 480px; /* Portadas estilizadas */
+object-fit: cover;
+margin-bottom: 20px;
+border: 1px solid #222;
+}
+.libro-card h3 { color: var(--rojo-brillante); margin-bottom: 10px; font-size: 1.3rem; }
+
+/* --- BOTONES CTA --- */
+.btn-cta {
+padding: 15px 35px;
+background: var(--gradiente);
+color: white;
+text-decoration: none;
+font-weight: bold;
+border-radius: 3px;
+border: 1px solid rgba(255,255,255,0.1);
+transition: 0.3s;
+display: inline-block;
+}
+.btn-cta:hover { transform: scale(1.05); box-shadow: 0 0 15px var(--rojo-sangre); }
+
+/* --- FORMULARIO --- */
+.contacto { background: #080808; padding: 80px 10%; }
+form { max-width: 500px; margin: 40px auto; display: flex; flex-direction: column; gap: 15px; }
+input, textarea { padding: 15px; background: #111; border: 1px solid #222; color: white; border-radius: 4px; }
+input:focus, textarea:focus { border-color: var(--rojo-sangre); outline: none; }
+
+/* --- FOOTER & ENLACES --- */
+footer { padding: 60px 10%; border-top: 1px solid #1a1a1a; text-align: center; font-size: 0.9rem; }
+.enlaces-internos { margin-bottom: 25px; }
+.enlaces-internos a { color: #777; text-decoration: none; margin: 0 15px; }
+.enlaces-internos a:hover { color: var(--rojo-brillante); }
+
+.instagram-link {
+color: white;
+text-decoration: none;
+font-weight: bold;
+padding: 5px 10px;
+border: 1px solid var(--rojo-sangre);
+transition: 0.3s;
+}
+.instagram-link:hover { background: var(--rojo-sangre); }
+
+/* SEO BACKLINKS EXPLANATION */
+.seo-box { background: #0a0a0a; border: 1px dashed #333; padding: 20px; margin-top: 50px; color: #555; font-size: 0.8rem; }
+
+#cookie-banner { position: fixed; bottom: 0; width: 100%; background: #8b0000; color: white; padding: 15px; text-align: center; z-index: 2000; }
+#cookie-banner button { background: white; border: none; padding: 5px 15px; margin-left: 10px; cursor: pointer; font-weight: bold; }
+
+@media (max-width: 768px) {
+.hero h1 { font-size: 2.2rem; }
+.grid-libros { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="index.html" class="logo">
+<svg class="moon-svg" viewBox="0 0 100 100">
+<defs>
+<linearGradient id="gradLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" style="stop-color:var(--rojo-sangre);" />
+<stop offset="100%" style="stop-color:var(--azul-noche);" />
+</linearGradient>
+</defs>
+<path d="M50 20 A30 30 0 1 1 50 80 A25 25 0 1 0 50 20" fill="url(#gradLogo)" />
+</svg>
+<span style="font-family: 'Cinzel'; font-weight: 700;">LUNA NEGRA</span>
+</a>
+<nav>
+<a href="index.html">INICIO</a>
+<a href="#libros">LIBRERÍA</a>
+<a href="#contacto">AUTORES</a>
+<a href="#contacto">CONTACTO</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<h1>Libros de fantasía y misterio</h1>
+<p>Descubre el refugio de los <strong>autores independientes</strong>. Novelas que desvelan secretos antiguos y realidades imposibles bajo el velo de la noche.</p>
+<a href="#libros" class="btn-cta">Descubrir libros</a>
+</section>
+
+<section id="libros" class="libreria">
+<h2>Nuestra Selección Editorial</h2>
+<div class="grid-libros">
+<article class="libro-card">
+<img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=600"
+alt="Libro de fantasía oscura Crónicas de un Reino Olvidado por autor independiente"
+title="Fantasía: Crónicas de un Reino Olvidado">
+<h3>Crónicas del Reino</h3>
+<p>La mejor <strong>fantasía</strong> épica con tintes de oscuridad profunda.</p>
+</article>
+
+<article class="libro-card">
+<img src="https://images.unsplash.com/photo-1543005127-d64e10147593?q=80&w=600"
+alt="Novela de misterio El Enigma de la Mansión de autores independientes"
+title="Misterio: El Enigma de la Mansión">
+<h3>El Enigma de la Mansión</h3>
+<p>Una <strong>novela de misterio</strong> que desafía toda lógica criminal.</p>
+</article>
+
+<article class="libro-card">
+<img src="https://images.unsplash.com/photo-1589998059171-988d887df646?q=80&w=600"
+alt="Thriller psicológico Susurros en el Sótano para amantes de la fantasía oscura"
+title="Thriller: Susurros en el Sótano">
+<h3>Susurros en el Sótano</h3>
+<p>Un <strong>thriller</strong> psicológico asfixiante y adictivo.</p>
+</article>
+</div>
+</section>
+
+<section id="contacto" class="contacto">
+<h2>Contacto con la Editorial</h2>
+<form action="/libros-fantasia-misterio" method="POST">
+<input type="text" placeholder="Nombre completo" required>
+<input type="email" placeholder="Email de contacto" required>
+<textarea rows="5" placeholder="Cuéntanos: ¿Buscas fantasía o misterio?"></textarea>
+<button type="submit" class="btn-cta" style="border:none; cursor:pointer;">ENVIAR MENSAJE</button>
+</form>
+</section>
+</main>
+
+<footer>
+<div class="enlaces-internos">
+<a href="aviso-legal.html">AVISO LEGAL</a> |
+<a href="privacidad.html">PRIVACIDAD</a> |
+<a href="cookies.html">COOKIES</a>
+</div>
+
+<p>Conecta con nosotros:
+<a href="https://www.instagram.com/javi_m.garcia?igsh=MTd2MXN2NzJ4OHJpbw=="
+target="_blank"
+rel="noopener noreferrer"
+class="instagram-link">INSTAGRAM</a>
+</p>
+
+<div class="seo-box">
+<p><strong>Estrategia SEO Linkbuilding (Entrantes):</strong> Esta página está diseñada para recibir backlinks desde blogs literarios especializados con el anchor text:
+<a href="#" style="color:#555; text-decoration:none;">"mejores libros de fantasía de autores independientes"</a>.</p>
+<p>Fuentes: Goodreads, Pinterest, y foros de narrativa de misterio.</p>
+</div>
+</footer>
+
+<div id="cookie-banner">
+Acepta nuestras cookies para sumergirte en el misterio.
+<button onclick="this.parentElement.style.display='none'">ACEPTAR</button>
+</div>
+
+</body>
+</html>
+
